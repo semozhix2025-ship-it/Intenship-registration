@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Registration - Start Your Journey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <div class="left-panel">
+            <div class="branding-content">
+                <div class="logo-wrapper">
+                    <img src="WhatsApp Image 2026-04-22 at 7.49.54 AM.jpeg" alt="Company Logo" class="company-logo">
+                </div>
+                <h1 class="main-heading">Start Your Journey</h1>
+                <p class="tagline">Join our internship program and unlock your potential. Transform your career with hands-on experience and mentorship from industry experts.</p>
+                <div class="features">
+                    <div class="feature-item">
+                        <span class="check-icon">✓</span>
+                        <span>Real-world projects</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="check-icon">✓</span>
+                        <span>Expert mentorship</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="check-icon">✓</span>
+                        <span>Career growth</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <div class="form-card">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                
+                <div class="step-indicators">
+                    <div class="step-dot active" data-step="1">1</div>
+                    <div class="step-line"></div>
+                    <div class="step-dot" data-step="2">2</div>
+                    <div class="step-line"></div>
+                    <div class="step-dot" data-step="3">3</div>
+                </div>
+
+                <form id="internshipForm">
+                    <!-- Step 1: Personal Info -->
+                    <div class="form-step active" data-step="1">
+                        <h2 class="step-title">Personal Information</h2>
+                        
+                        <div class="input-group">
+                            <input type="text" id="fullName" required>
+                            <label for="fullName">Full Name</label>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Email Address</label>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="tel" id="phone" required>
+                            <label for="phone">Phone Number</label>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="date" id="dob" required>
+                            <label for="dob" class="filled">Date of Birth</label>
+                            <span class="error-message"></span>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Academic Info -->
+                    <div class="form-step" data-step="2">
+                        <h2 class="step-title">Academic Information</h2>
+                        
+                        <div class="input-group">
+                            <input type="text" id="college" required>
+                            <label for="college">College/University Name</label>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="text" id="branch" required>
+                            <label for="branch">Branch/Major</label>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="text" id="year" required>
+                            <label for="year">Year of Study</label>
+                            <span class="error-message"></span>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Internship Preference -->
+                    <div class="form-step" data-step="3">
+                        <h2 class="step-title">Internship Preferences</h2>
+                        
+                        <div class="input-group">
+                            <select id="course" required>
+                                <option value="" disabled selected></option>
+                                <option value="fullstack">Full Stack Development</option>
+                                <option value="aiml">AI/ML</option>
+                                <option value="cybersecurity">Cyber Security</option>
+                                <option value="game-dev">Game Development</option>
+                                <option value="ui-ux">UI/UX Design</option>
+                                <option value="python-dev">Python Development</option>
+                                <option value="blockchain">Blockchain Development</option>
+                                <option value="cloud">Cloud Computing</option>
+                                <option value="data-analytics">Data Analytics</option>
+                                <option value="ai-agent">AI Agent Development</option>
+                            </select>
+                            <label for="course">Preferred Course</label>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <select id="duration" required>
+                                <option value="" disabled selected></option>
+                                <option value="1">1 Month</option>
+                                <option value="2">2 Months</option>
+                                <option value="3">3 Months</option>
+                                <option value="6">6 Months</option>
+                            </select>
+                            <label for="duration">Preferred Duration</label>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="date" id="startDate" required>
+                            <label for="startDate" class="filled">Start Date</label>
+                            <span class="error-message"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn btn-back" id="backBtn">Back</button>
+                        <button type="button" class="btn btn-next" id="nextBtn">Next</button>
+                        <button type="submit" class="btn btn-submit" id="submitBtn">Submit Application</button>
+                    </div>
+                </form>
+
+                <footer class="form-footer">
+                    <p>© 2025 Semozhix. All rights reserved.</p>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <div class="success-modal" id="successModal">
+        <div class="success-content">
+            <div class="checkmark-wrapper">
+                <svg class="checkmark" viewBox="0 0 52 52">
+                    <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+                    <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                </svg>
+            </div>
+            <h2>Application Submitted!</h2>
+            <p>Thank you for applying. We'll review your application and get back to you soon.</p>
+            <button class="btn btn-close" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
